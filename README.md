@@ -13,6 +13,7 @@
 | 3 | 遥操作中的主动视觉 | `research-directions/03-active-vision-for-teleoperation.md` |
 | 4 | 人形全身控制数据集 | `research-directions/04-humanoid-whole-body-datasets.md` |
 | 5 | 湿实验室自动化的力觉应用 | `research-directions/05-haptics-for-wet-lab-automation.md` |
+| 6 | 主动视觉×可变形操作 | `research-directions/06-active-vision-for-deformable-manipulation.md` |
 
 ## 规则
 
